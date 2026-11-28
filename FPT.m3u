@@ -164,50 +164,73 @@ udp://@225.1.1.171:30120
 udp://@225.1.1.166:30120
 #EXTINF:-1 group-title="Truyền Hình HTV"tvg-logo="https://i.ibb.co/R6myMTc/cchtvthethao.webp" tvg-id="cecd99d151bcb92a3866024f08c07b9f ",HTV Thể Thao
 udp://@225.1.1.165:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://static.wikia.nocookie.net/logos/images/2/26/KIX.png/revision/latest/scale-to-width-down/1200?cb=20211017094335&path-prefix=vi",KiX
-udp://@225.1.2.144:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.postimg.cc/bJ4n1D6n/Warner-TV-Asia.png",Warner Bros TV HD
-udp://@225.1.1.139:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png",Cinema World
-udp://@225.1.1.142:30120
+
+
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://img-zlr1.tv360.vn/image1/2021/09/30/21/1633012168716/95bc496176f2_640_360.png",AXN HD
+udp://@225.1.2.225:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://img-zlr1.tv360.vn/image1/2021/09/30/21/1633012334655/9f82fec7aa58_640_360.png",ABC AUSTRALIA
+udp://@225.1.2.21:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.postimg.cc/tCHWwG9R/143.png",Animal Planet
+udp://@225.1.1.231:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/KL9oaqc.png",Asian Food Network 
+udp://@225.1.1.198:30120
+#EXTINF:0 tvg-id="arirang" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/DZNTBjC.png",Arirang (HD 8Mbps)
+udp://@225.1.1.201:30120
 #EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.ytimg.com/vi/0jFG4yuzMRo/maxresdefault.jpg",BBC Earth HD
 udp://@225.1.2.24:30120
 #EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.ytimg.com/vi/jL2fsQB9J-g/maxresdefault.jpg",BBC News
 udp://@225.1.2.74:30120
 #EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://s72140.cdn.mytvnet.vn/vimages/7d/d5/58/8c/ce/ea/7d58c-pcbeebieshd-channel-unkn.png",BBC CbeeBies (HD 8Mbps)
 udp://@225.1.1.134:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://freight.cargo.site/w/1200/i/3cf72163d993c4d87263e6d4990ec4ccdd1e14b09ce89e6e35dee1de83ef4985/CN.jpg",CARTOON NETWORK HD
-udp://@225.1.2.231:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/VO7PRty.png",Outdoor Channel (HD 8Mbps)
-udp://@225.1.2.215:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/7nIUtCU.png",HBO
-udp://@225.1.2.233:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://img-zlr1.tv360.vn/image1/2021/09/30/21/1633012168716/95bc496176f2_640_360.png",AXN HD
-udp://@225.1.2.225:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://cms.cignal.tv/Upload/Images/Discovery-Asia.png",Discovery Asia HD
-udp://@225.1.2.223:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://img-zlr1.tv360.vn/image1/2021/09/30/21/1633012334655/9f82fec7aa58_640_360.png",ABC AUSTRALIA
-udp://@225.1.2.21:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="http://i.imgur.com/lB0VeoB.png",Discovery Channel HD
-udp://@225.1.1.238:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.postimg.cc/tCHWwG9R/143.png",Animal Planet
-udp://@225.1.1.231:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="http://i.imgur.com/2gKHeDW.png",Fashion TV HD
-udp://@225.1.2.227:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600823240223/dc739d55a0f5_480_270.png",NHK WORLD JAPAN (HD 8Mbps)
-udp://@225.1.1.47:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/1280px-TLC_Logo.svg.png",TLC (HD 8Mbps)
-udp://@225.1.1.236:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/YF2zMTz.png",France 24
-udp://@225.1.2.211:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.postimg.cc/sfkTP1qX/davinci.png",Da Vinci HD
-udp://@225.1.1.197:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/i7aYwdZ.png",BBC Lifestyle (HD 8Mbps)
+udp://@225.1.2.156:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/rxFZgIK.png",Bloomberg (HD 8Mbps)
+udp://@225.1.2.91:30120
 #EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/LjOE7VC.png",CNN
 udp://@225.1.1.242:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/KL9oaqc.png",Asian Food Network 
-udp://@225.1.1.198:30120
-#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://img-ali1.tv360.vn/image1/2024/05/03/23/1714753734110/8e356cdac7e9_640_360.png",TV5MONDE Asie 
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://www.voilah.sg/wp-content/uploads/2020/04/cinema-world-2.png",Cinema World
+udp://@225.1.1.142:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/NzROY7r.png",Cinemax (HD 8Mbps)
+udp://@225.1.2.157:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://freight.cargo.site/w/1200/i/3cf72163d993c4d87263e6d4990ec4ccdd1e14b09ce89e6e35dee1de83ef4985/CN.jpg",CARTOON NETWORK HD
+udp://@225.1.2.231:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/C8nDHeY.png",Cartoonito (HD 8Mbps)
+udp://@225.1.1.138:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CNBC.png",CNBC (HD 8Mbps)
+udp://@225.1.1.232:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/RIQE8kA.png",CNA (HD 8Mbps)
+udp://@225.1.1.202:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://cms.cignal.tv/Upload/Images/Discovery-Asia.png",Discovery Asia HD
+udp://@225.1.2.223:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="http://i.imgur.com/lB0VeoB.png",Discovery Channel HD
+udp://@225.1.1.238:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.postimg.cc/sfkTP1qX/davinci.png",Da Vinci HD
+udp://@225.1.1.197:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/N69Cori.png",Dreamworks (HD 8Mbps)
+udp://@225.1.1.136:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/Ppi36a4.png",DW (English) (HD 8Mbps)
+udp://@225.1.1.46:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="http://i.imgur.com/2gKHeDW.png",Fashion TV HD
+udp://@225.1.2.227:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/YF2zMTz.png",France 24
+udp://@225.1.2.211:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/7nIUtCU.png",HBO
+udp://@225.1.2.233:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://static.wikia.nocookie.net/logos/images/2/26/KIX.png/revision/latest/scale-to-width-down/1200?cb=20211017094335&path-prefix=vi",KiX
+udp://@225.1.2.144:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/vylHBC8.png",KBS World (HD 8Mbps)
+udp://@225.1.1.196:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600823240223/dc739d55a0f5_480_270.png",NHK WORLD JAPAN (HD 8Mbps)
+udp://@225.1.1.47:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.imgur.com/VO7PRty.png",Outdoor Channel (HD 8Mbps)
+udp://@225.1.2.215:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/1280px-TLC_Logo.svg.png",TLC (HD 8Mbps)
+udp://@225.1.1.236:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/TV5_Monde_Asie.png",TV5 Monde Asie (HD 8Mbps)
 udp://@225.1.1.200:30120
+#EXTINF:-1 group-title="Truyền Hình Quốc Tế VIP " tvg-logo="https://i.postimg.cc/bJ4n1D6n/Warner-TV-Asia.png",Warner Bros TV HD
+udp://@225.1.1.139:30120
+
 #EXTINF:-1 tvg-id="boxhits" group-title="Truyền Hình Quốc Tế VIP" tvg-logo="https://img.vtvprime.vn/aPZvboOAKa1wI9F1SICEoUHdjz2oFB1ivWybejkenro/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMDFjNjI3OTItMjkyMy00NTRmLWI3YjgtZDBmNzAxNDhjZWM3LnBuZw==.png", Box Hits
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
